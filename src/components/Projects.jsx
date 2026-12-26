@@ -10,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 const PROJECTS = [
   {
     name: 'Travelogue',
-    img: 'https://imgur.com/FNK5Zss',
+    img: 'https://i.imgur.com/FNK5Zss.png',
     desc: 'A Full stack travel app that helps you plan, track and log your trips w/OAuth2.0 for Google Authentication',
     tech: ['Django', 'Python', 'OAuth2.0', 'PostgreSQL', 'Bootstrap'],
     links: [
@@ -20,7 +20,7 @@ const PROJECTS = [
   },
   {
     name: 'FotoBook',
-    img: 'https://imgur.com/bmrh8sJ',
+    img: 'https://i.imgur.com/bmrh8sJ.png',
     desc: 'A Full stack app collaboration that recreates the Instagram user experience. Utilizing MERN stack and JWT Authentication. Complete with full CRUD operations hitting all RESTful API calls.',
     tech: ['MERN Stack', 'JavaScript', 'HTML', 'CSS'],
     links: [
@@ -40,7 +40,7 @@ const PROJECTS = [
   },
   {
     name: 'Simon Says',
-    img: 'https://camo.githubusercontent.com/19afd36991f68237a6c4bde3b927b9fa6298d1bb5e920e3dd444fadc7b15753b/68747470733a2f2f692e6779617a6f2e636f6d2f63386333393038613036303031383938663263626362316535623338656431332e6a7067',
+    img: 'https://i.imgur.com/Jj3pkRr.png',
     desc: 'A classic Windows themed Simon Says game! Created with JS, HTML, and CSS, This was the very first game that I created to start my journey as a software developer!',
     tech: ['JavaScript', 'HTML', 'CSS'],
     links: [
