@@ -10,17 +10,17 @@ gsap.registerPlugin(ScrollTrigger);
 const PROJECTS = [
   {
     name: 'Travelogue',
-    img: 'https://i.gyazo.com/a58e1fdb0a1a097b63abbab19b7741cd.jpg',
+    img: 'https://imgur.com/FNK5Zss',
     desc: 'A Full stack travel app that helps you plan, track and log your trips w/OAuth2.0 for Google Authentication',
     tech: ['Django', 'Python', 'OAuth2.0', 'PostgreSQL', 'Bootstrap'],
     links: [
-      ['Demo', 'https://travelogue.herokuapp.com'],
-      ['GitHub', 'https://github.com/evanenc/travelogue'],
+      ['Demo', 'https://travelogue-u3ie.onrender.com/'],
+      ['GitHub', 'https://github.com/efrainenc/travelogue'],
     ],
   },
   {
     name: 'FotoBook',
-    img: 'https://i.gyazo.com/13e2920de1b35e6b31e236490f445bdc.png',
+    img: 'https://imgur.com/bmrh8sJ',
     desc: 'A Full stack app collaboration that recreates the Instagram user experience. Utilizing MERN stack and JWT Authentication. Complete with full CRUD operations hitting all RESTful API calls.',
     tech: ['MERN Stack', 'JavaScript', 'HTML', 'CSS'],
     links: [
@@ -30,7 +30,7 @@ const PROJECTS = [
   },
   {
     name: 'HAPI HOUR',
-    img: 'https://camo.githubusercontent.com/81f8a71f750107cd04914867f2d42645934782171a222a26a287018d8708b386/68747470733a2f2f696d6775722e636f6d2f43784558506b442e6a7067',
+    img: 'https://camo.githubusercontent.com/62bb130b0404fecda9d8468c0f6d5058b3823d785be627059f2bb26672e8c845/68747470733a2f2f696d6775722e636f6d2f43784558506b442e6a7067',
     desc: 'A React app collaboration that utilizes API calls to provide the user with any cocktail of various categories.',
     tech: ['React', 'JavaScript', 'HTML', 'CSS'],
     links: [
